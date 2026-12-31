@@ -8,7 +8,7 @@ scipy==1.13.1
 streamlit==1.69.0
 joblib==1.6.0
 tldextract==5.1.2
-shap==0.54.1
+shap==0.46.0
 
 # Note:
 # PyArrow is intentionally not installed in the current macOS Intel environment.
