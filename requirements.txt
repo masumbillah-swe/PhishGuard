@@ -1,0 +1,16 @@
+# PhishGuard dependencies
+# Python 3.12 | macOS Intel tested
+
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+scipy==1.13.1
+streamlit==1.69.0
+joblib==1.6.0
+tldextract==5.1.2
+shap==0.54.1
+
+# Note:
+# PyArrow is intentionally not installed in the current macOS Intel environment.
+# The app uses HTML tables instead of st.dataframe().
+# Streamlit may report a missing PyArrow dependency via pip check.
